@@ -1,23 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Playerslist from './Playerslist';
+import Player from './Player'
+import Players from './Players'
 
 function App() {
+  const fut26Theme = {
+    backgroundColor: '#000000',
+    minHeight: '100vh',
+    textAlign: 'center',
+    padding: '20px',
+  };
+
+  const titleStyle = {
+    color: '#00ffff', // Cyan
+    fontSize: '4rem',
+    fontWeight: '900',
+    textShadow: '0 0 15px #00ffff',
+    marginBottom: '30px'
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={fut26Theme}>
+      <h1 style={titleStyle}>FUT26</h1>
+      <Playerslist/>
     </div>
   );
 }
